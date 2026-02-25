@@ -36,3 +36,9 @@ public class SistemaVentas {
             }
         }
     }
+
+    public void eliminarVenta(String codEliminar) {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'eliminarVenta'");
+    }
+}
